@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10172a" />
+  <title>Campusly — College Events</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Campusly home">
+      <span class="brand-mark">✦</span> campusly
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="#events">Explore events</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="mailto:events@yourcollege.edu?subject=Submit%20a%20campus%20event">＋ Host an event</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <div class="eyebrow"><span></span> Your campus, more connected</div>
+      <h1>Make campus<br />life unforgettable.</h1>
+      <p>Find your people, try something new, and never miss what’s happening on campus. Your next great memory starts here.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#events">Explore events&nbsp; ↓</a>
+        <a class="button button-ghost" href="mailto:events@yourcollege.edu?subject=Submit%20a%20campus%20event">＋ Submit an event</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="events">
+    <div class="section-heading">
+      <div>
+        <h2>Find your next thing</h2>
+        <p>Good people, great plans. What are you in the mood for?</p>
+      </div>
+      <label class="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search events..." aria-label="Search events" />
+      </label>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter events by category">
+      <button class="filter selected" data-category="All">All events</button>
+      <button class="filter" data-category="Tech">Tech</button>
+      <button class="filter" data-category="Music">Music</button>
+      <button class="filter" data-category="Sports">Sports</button>
+      <button class="filter" data-category="Career">Career</button>
+      <button class="filter" data-category="Arts">Arts</button>
+      <button class="filter" data-category="Food">Food</button>
+    </div>
+
+    <section class="events" id="eventGrid" aria-live="polite"></section>
+
+    <aside class="bottom-banner">
+      <div>
+        <h3>Bringing something to campus?</h3>
+        <p>Share your event with the whole college community.</p>
+      </div>
+      <a class="button button-primary" href="mailto:events@yourcollege.edu?subject=Submit%20a%20campus%20event">Submit your event&nbsp; →</a>
+    </aside>
+  </main>
+
+  <footer>
+    <span>© 2026 Campusly · Made for campus life</span>
+    <span>Questions? <a href="mailto:events@yourcollege.edu">events@yourcollege.edu</a></span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
